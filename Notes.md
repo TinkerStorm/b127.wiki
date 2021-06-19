@@ -41,3 +41,38 @@ list.map(([a, b]) => `${a} ~ ${b} = ${
   (fastLevenshtein.get(a, b) / (a.length + b.length)).toFixed(3)
 }`).join("\n")
 ```
+
+## Group / Filter / Sort
+
+The existence of different categories and operations implies they can be compounded together.
+
+- [ ] Group by...
+  - [ ] Continuity
+  - [ ] Film
+    - [ ] Scene
+  - [ ] Book
+    - [ ] Chapter
+  - [ ] Show
+    - [ ] Episode
+    - [ ] Season
+  - [ ] Year
+  - [ ] Speaker
+- [ ] Filter by...
+  - [ ] Film
+  - [ ] Show (Episode, Season, Continuity)
+  - [ ] Universe
+  - [ ] Year
+  - [ ] Speaker
+- [ ] Sort by...
+  - [ ] Speaker
+  - [ ] ~~Line position~~ - irrelevent
+
+## Additional factors
+
+- Consideration for phrase weight (allowing a neural net to learn the weight of different word relations)
+- Use of syllables instead of words
+- Allow use of punctuation and symbols
+  - A sentence should end only if there is a space after a full stop (typically).
+  - How should a sentence terminator be handled in the middle of a quote / speech line? - specifically referring to literature
+- Consider use of `.toml` as an alternative data store method. Very much native to that of what was planned with `.markov`.
+- Consider possibility for another library to take a result from `markov-storm` and compile it into a video clip based on the words and context provided (intended origin, character*s* to say this line, etc.)
