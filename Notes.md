@@ -76,3 +76,4 @@ The existence of different categories and operations implies they can be compoun
   - How should a sentence terminator be handled in the middle of a quote / speech line? - specifically referring to literature
 - Consider use of `.toml` as an alternative data store method. Very much native to that of what was planned with `.markov`.
 - Consider possibility for another library to take a result from `markov-storm` and compile it into a video clip based on the words and context provided (intended origin, character*s* to say this line, etc.)
+- Consider possibility to allow for the data to be exported to a file or a database.
