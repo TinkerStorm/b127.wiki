@@ -41,7 +41,7 @@ Time taken to slice each clip increases exponentially with start and end timesta
 
 ## An *unwritten* policy
 
-All content generated from this should not be published onto **ANY SOCIAL MEDIA SITE** without the neccessary approval from the original creators. (or by reading their terms to check if such is OK with some form of written approval either by email, letter, etc. - I do not want to see it and I do not want to know that you have it, but it is worth the effort in disclosing such use.)
+All content generated from this should not be published onto **ANY SOCIAL MEDIA SITE** without the neccessary approval from the original creators with some form of written approval either by email, letter, etc. (or by reading their terms to check if such is OK.) I do not want to see it and I do not want to know that you have it, but it is worth the effort in disclosing such use.
 
 If content generated from this library is published with such approval, I would expect the creator / uploader to disclose that a program was used to generate the content - for both viewer and legal purposes.
 
