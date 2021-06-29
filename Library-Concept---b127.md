@@ -39,6 +39,19 @@ The use of `-ss <start>`, `-i <file>`, `-to <end>` and `<output>` as arguments a
 
 Time taken to slice each clip increases exponentially with start and end timestamps. The merging of files however is a little more complex, the need to use a file list in itself requires the program to be able to name files with specific timestamps and the neccessary terms to be called upon at a later date. These clips should also be cached (but only locally).
 
+Generated files could follow the format of `./{entry_path}/{from}-{until}.mp4`, being saved to the user root at `~/.b127/clips` (or with an override path). 
+
+```
+# file list of generated clips
+file '/path/to/file1.wav'
+file '/path/to/file2.wav'
+file '/path/to/file3.wav'
+```
+
+```
+ffmpeg -f concat -safe 0 -i mylist.txt -c copy output.wav
+```
+
 ## An *unwritten* policy
 
 All content generated from this should not be published onto **ANY SOCIAL MEDIA SITE** without the neccessary approval from the original creators with some form of written approval either by email, letter, etc. (or by reading their terms to check if such is OK.) I do not want to see it and I do not want to know that you have it, but it is worth the effort in disclosing such use.
