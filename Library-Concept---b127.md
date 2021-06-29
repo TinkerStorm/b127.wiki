@@ -32,3 +32,19 @@ interface Segment {
   file: string // from specific file? or is that included at the top of the program (i.e. only allowing one video file to be parsed / used at a time)
 }
 ```
+
+## Research into `ffmpeg`
+
+The use of `-ss <start>`, `-i <file>`, `-to <end>` and `<output>` as arguments are to be in the order as given. The timestamp format used by [journey](https://github.com/sudojunior/journey) is *almost what is needed*.
+
+Time taken to slice each clip increases exponentially with start and end timestamps. The merging of files however is a little more complex, the need to use a file list in itself requires the program to be able to name files with specific timestamps and the neccessary terms to be called upon at a later date. These clips should also be cached (but only locally).
+
+## An *unwritten* policy
+
+All content generated from this should not be published onto **ANY SOCIAL MEDIA SITE** without the neccessary approval from the original creators. (or by reading their terms to check if such is OK with some form of written approval either by email, letter, etc. - I do not want to see it and I do not want to know that you have it, but it is worth the effort in disclosing such use.)
+
+If content generated from this library is published with such approval, I would expect the creator / uploader to disclose that a program was used to generate the content - for both viewer and legal purposes.
+
+As a scripter / programmer myself, I acknowledge that this is likely to be used for exactly that and that I am not to be held liable for another's actions in how they operate (i.e. republishing of content without permission, attempts to obfustercate visual or audio source to mitigate copyright infringement, etc. etc.) - there is not enough I can do by myself or with the support of a community to stop the act of piracy. But it can be discouraged within the project details and it most certainly will not be used as a defence in court.
+
+This project is of my own interest to understand how words and phrases are connected with each other and how a neural net could use the generated word mappings to generate its own set of connections. While it is of personal venture, it can be scoped for educational use (considering that is how it was created).
