@@ -57,6 +57,17 @@ ffmpeg -f concat -safe 0 -i mylist.txt -c copy final.mp4
 ffmpeg -f concat -safe 0 -i <List> -c copy <Destination>
 ```
 
+## Structures
+
+| Variation | Difficulty* | Description? |
+| --------- | ----------- | ------------ |
+| Sentences / <br>Subsections | Easy | Easiest to construct from existing content, either via WebVTT or matching to audio. |
+| Words | Hard | Requires individual matching of each word, might not allow overlapping speakers. |
+| Syllables | Extreme | Requires understanding of word structure and sentence flow. |
+| Letters | Insane | Timestamps won't be provided, cannot be used by the video compiler - intended to research dictionary words. |
+
+`*` = Relative difficulty
+
 ## An *unwritten* policy
 
 All content generated from this should not be published onto **ANY SOCIAL MEDIA SITE** without the neccessary approval from the original creators with some form of written approval either by email, letter, etc. (or by reading their terms to check if such is OK.) I do not want to see it and I do not want to know that you have it, but it is worth the effort in disclosing such use.
