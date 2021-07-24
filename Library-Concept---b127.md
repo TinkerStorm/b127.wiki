@@ -49,9 +49,9 @@ file '/path/to/file3.wav'
 ```
 
 ```
-ffmpeg -ss 00:01:00 -i file.mp4 -t 40 clip.mp4 # grab 40 seconds from 1m
-ffmpeg -ss 00:01:00 -i file.mp4 -t 00:01:40 clip.mp4 # grab between 1m and 1m40s
-ffmpeg -ss <Start> -i <Source> -t <Duration(in seconds)/End> <Destination>
+ffmpeg -i file.mp4 -ss 00:01:00 -t 40 clip.mp4 # grab 40 seconds from 1m
+ffmpeg -i file.mp4 -ss 00:01:00 -t 00:01:40 clip.mp4 # grab between 1m and 1m40s
+ffmpeg -i <Source> -ss <Start> -to <End> <Destination>
 
 ffmpeg -f concat -safe 0 -i mylist.txt -c copy final.mp4
 ffmpeg -f concat -safe 0 -i <List> -c copy <Destination>
