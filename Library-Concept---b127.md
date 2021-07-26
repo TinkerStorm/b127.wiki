@@ -35,6 +35,8 @@ interface Segment {
 
 ## Research into `ffmpeg`
 
+[Demo Word Mapping (partial) - Google Sheets](https://docs.google.com/spreadsheets/d/1wbxDCx6Lfsk5zZeSEq7xll81peV3G7IYD1wzD9pSMjQ/edit#gid=0)
+
 The use of `-i <file>`, `-ss <start>`, `-to <end>` and `<output>` as arguments are to be in the order as given. The timestamp format used by [journey](https://github.com/sudojunior/journey) is *almost what is needed*.
 
 Time taken to slice each clip increases exponentially with start and end timestamps. The merging of files however is a little more complex, the need to use a file list in itself requires the program to be able to name files with specific timestamps and the neccessary terms to be called upon at a later date. These clips should also be cached (but only locally).
