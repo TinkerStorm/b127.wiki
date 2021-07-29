@@ -59,6 +59,16 @@ ffmpeg -f concat -safe 0 -i mylist.txt -c copy final.mp4
 ffmpeg -f concat -safe 0 -i <List> -c copy <Destination>
 ```
 
+### Entry Clip Reversal
+
+There are two scenes in 'Stargate Atlantis' where Hermiod speaks in reverse, uttering [the following lines (yt comment)](https://www.youtube.com/watch?v=83CT0r2Db5g&lc=Ugwly7n_qhSewMaZ5sh4AaABAg):
+- these humans are infants
+- the incompetence of these humans is beginning to make me angry
+
+There is a possibility that the extracted clips can be reversed but it may require the extra step to ensure that happens.
+- ["audio reverse" flag](https://ffmpeg.org/ffmpeg-filters.html#areverse)
+- [video "reverse" flag](https://ffmpeg.org/ffmpeg-filters.html#reverse)
+
 ## Structures
 
 | Variation | Difficulty* | Description? |
