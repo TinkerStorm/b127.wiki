@@ -69,6 +69,28 @@ There is a possibility that the extracted clips can be reversed but it may requi
 - ["audio reverse" flag](https://ffmpeg.org/ffmpeg-filters.html#areverse)
 - [video "reverse" flag](https://ffmpeg.org/ffmpeg-filters.html#reverse)
 
+### Entry Mapping Extension?
+
+Focusing on music covers / remixes to use an existing transcript and modify the offset or speed to match the new record.
+
+```
+# target the folder, to use the same mappings
+# @bucket implies other repositories / collections can be made available and hooked into as dependencies
+uses: [@bucket]/path/to/transcript
+# use of ./ indicates it is partially relative, from the bucket base path
+uses: ./path/to/transcript
+```
+
+FFMPEG Arguments:
+
+- `-filter:v` with `setpts=PTS{scale}` where scale is a factor at which the speed is modified (\* for increase, / for decrease - followed by a float).
+- `-filter:a` with `atempo` as a repeating argument to modify the progression of the audio track.
+- `-filter_complex` is a third argument which uses a combination of the two with an expression format to aggregate the audio and video channels.
+
+```
+speed: *1.25
+speed: /1.25
+```
 ## Structures
 
 | Variation | Difficulty* | Description? |
